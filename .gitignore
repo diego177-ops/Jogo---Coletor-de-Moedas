@@ -1,0 +1,29 @@
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Node (caso use depois)
+node_modules/
+
+# Logs
+*.log
+
+# Arquivos temporários
+*.tmp
+*.cache
+
+# VS Code
+.vscode/
+
+# Arquivos do sistema Windows
+desktop.ini
+
+# Backup
+*.bak
+
+# Configuração do GitHub Desktop
+*.lock
+
+# Mac
+.AppleDouble
+.LSOverride
