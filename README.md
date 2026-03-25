@@ -60,4 +60,4 @@ Este projeto foi desenvolvido no SENAI com o objetivo de praticar:
 
 ## 👨‍💻 Autor
 
-Desenvolvido por Lukas Alves 🚀
+Desenvolvido por Diego
